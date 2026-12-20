@@ -28,6 +28,6 @@ Curso a faculdade de Data Science na Fatec de Ourinhos.
 ---
 
 <<div align="center">
-  <img alt="pacman contribution graph" src="./NOME_DO_ARQUIVO.svg" />
+  <img alt="pacman contribution graph" src="acrade-contributions.svg" />
 </div>
 
