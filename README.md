@@ -24,3 +24,13 @@ Curso a faculdade de Data Science na Fatec de Ourinhos.
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
   <img src="https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white" alt="Markdown" />
 </div>
+
+---
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MarcosGabrielDF/MarcosGabrielDF/output/pacman-contribution-graph-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MarcosGabrielDF/MarcosGabrielDF/output/pacman-contribution-graph.svg" />
+    <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/MarcosGabrielDF/MarcosGabrielDF/output/pacman-contribution-graph.svg" />
+  </picture>
+</div>
